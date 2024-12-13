@@ -1,8 +1,4 @@
-Welcome to the hxgamelib2 wiki!
-
-TODO
-
-Gamelib2 API:
+Gamelib2 API TODO:
 * ISO 639 support (generate language classes from that data);
 * language packs should be packed into one file; StringManager should load all and connect them with a language code;
 * better integration of the StringManager so that components created after Lang set event dispatch should still take
